@@ -21,9 +21,9 @@
           "quota": 70
         },
         {
-          "entries": 63,
+          "entries": 64,
           "name": "Super Gas",
-          "percent_full": "90.0%",
+          "percent_full": "91.4%",
           "quota": 70
         },
         {
@@ -91,6 +91,6 @@
       "name": "FMP NHRA Arizona Nationals"
     }
   ],
-  "generated_epoch": 1797812515,
-  "last_checked": "2026-12-21T00:21:55.773178Z"
+  "generated_epoch": 1797832561,
+  "last_checked": "2026-12-21T05:56:01.603739Z"
 }
